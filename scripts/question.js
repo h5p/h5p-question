@@ -1469,6 +1469,7 @@ H5P.Question = (function ($, EventDispatcher, JoubelUI) {
 
       if (isSubmitting && extras.textIfSubmitting) {
         text = extras.textIfSubmitting;
+        options['aria-label'] = text;
       }
 
       buttons[id] = {
